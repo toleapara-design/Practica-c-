@@ -1,0 +1,150 @@
+Lokacija: Chishinau (gorod, Causeni
+)
+  Pogoda: dozhd, tMin: 16, tMax: 23, Davlenie: 751, Veter: 8 m/s YuV, Vlazhnost: 75, Osadki: 4.6
+Lokacija: Balti (gorod, Anenii Noi
+)
+  Pogoda: dozhd, tMin: 14, tMax: 20, Davlenie: 755, Veter: 11 m/s Yu, Vlazhnost: 43, Osadki: 12.3
+Lokacija: Tiraspol (gorod, Criuleni
+)
+  Pogoda: yasno, tMin: 13, tMax: 21, Davlenie: 750, Veter: 10 m/s V, Vlazhnost: 44, Osadki: 0
+Lokacija: Tighina (gorod, Drochia
+)
+  Pogoda: yasno, tMin: 16, tMax: 26, Davlenie: 753, Veter: 7 m/s YuV, Vlazhnost: 50, Osadki: 0
+Lokacija: Ribnita (gorod, Orhei
+)
+  Pogoda: solnechno, tMin: 16, tMax: 24, Davlenie: 753, Veter: 9 m/s YuZ, Vlazhnost: 89, Osadki: 0
+Lokacija: Cahul (gorod, Anenii Noi
+)
+  Pogoda: pasmurano, tMin: 10, tMax: 19, Davlenie: 763, Veter: 7 m/s S, Vlazhnost: 80, Osadki: 0
+Lokacija: Ungheni (gorod, UTA Gagauzia
+)
+  Pogoda: yasno, tMin: 15, tMax: 25, Davlenie: 761, Veter: 12 m/s V, Vlazhnost: 73, Osadki: 0
+Lokacija: Soroca (gorod, Cimislia
+)
+  Pogoda: pasmurano, tMin: 16, tMax: 21, Davlenie: 748, Veter: 2 m/s YuZ, Vlazhnost: 61, Osadki: 0
+Lokacija: Orhei (gorod, Glodeni
+)
+  Pogoda: pasmurano, tMin: 10, tMax: 19, Davlenie: 752, Veter: 13 m/s Z, Vlazhnost: 50, Osadki: 0
+Lokacija: Comrat (gorod, Causeni
+)
+  Pogoda: yasno, tMin: 16, tMax: 21, Davlenie: 751, Veter: 10 m/s SV, Vlazhnost: 88, Osadki: 0
+Lokacija: Dubasari (gorod, Riscani
+)
+  Pogoda: dozhd, tMin: 14, tMax: 22, Davlenie: 747, Veter: 3 m/s YuV, Vlazhnost: 79, Osadki: 9.8
+Lokacija: Straseni (gorod, Telenesti
+)
+  Pogoda: pasmurano, tMin: 15, tMax: 20, Davlenie: 755, Veter: 15 m/s S, Vlazhnost: 60, Osadki: 0
+Lokacija: Ceadir-Lunga (gorod, Taraclia
+)
+  Pogoda: yasno, tMin: 12, tMax: 20, Davlenie: 758, Veter: 7 m/s S, Vlazhnost: 91, Osadki: 0
+Lokacija: Causeni (gorod, Taraclia
+)
+  Pogoda: solnechno, tMin: 15, tMax: 25, Davlenie: 746, Veter: 3 m/s S, Vlazhnost: 51, Osadki: 0
+Lokacija: Edinet (gorod, Singerei
+)
+  Pogoda: pasmurano, tMin: 18, tMax: 28, Davlenie: 753, Veter: 2 m/s S, Vlazhnost: 60, Osadki: 0
+Lokacija: Drochia (gorod, Cantemir
+)
+  Pogoda: dozhd, tMin: 16, tMax: 21, Davlenie: 759, Veter: 1 m/s SV, Vlazhnost: 86, Osadki: 6.7
+Lokacija: Ialoveni (gorod, Ungheni
+)
+  Pogoda: pasmurano, tMin: 18, tMax: 26, Davlenie: 758, Veter: 6 m/s S, Vlazhnost: 51, Osadki: 0
+Lokacija: Hincesti (gorod, Anenii Noi
+)
+  Pogoda: yasno, tMin: 18, tMax: 28, Davlenie: 747, Veter: 2 m/s YuZ, Vlazhnost: 62, Osadki: 0
+Lokacija: Falesti (gorod, Cahul
+)
+  Pogoda: oblachno, tMin: 11, tMax: 23, Davlenie: 750, Veter: 2 m/s S, Vlazhnost: 46, Osadki: 0
+Lokacija: Calarasi (gorod, Ocnita
+)
+  Pogoda: dozhd, tMin: 14, tMax: 24, Davlenie: 764, Veter: 14 m/s SZ, Vlazhnost: 82, Osadki: 10.2
+Lokacija: Congraz (selo, Drochia
+)
+  Pogoda: pasmurano, tMin: 10, tMax: 22, Davlenie: 756, Veter: 1 m/s YuV, Vlazhnost: 46, Osadki: 0
+Lokacija: Costesti (selo, Riscani
+)
+  Pogoda: dozhd, tMin: 12, tMax: 18, Davlenie: 745, Veter: 3 m/s YuZ, Vlazhnost: 53, Osadki: 1.6
+Lokacija: Carpineni (selo, Nisporeni
+)
+  Pogoda: dozhd, tMin: 10, tMax: 17, Davlenie: 761, Veter: 8 m/s V, Vlazhnost: 53, Osadki: 2.2
+Lokacija: Carpineni (selo, Nisporeni
+)
+  Pogoda: yasno, tMin: 10, tMax: 19, Davlenie: 751, Veter: 5 m/s Yu, Vlazhnost: 63, Osadki: 0
+Lokacija: Baurci (selo, Calarasi
+)
+  Pogoda: yasno, tMin: 10, tMax: 19, Davlenie: 749, Veter: 7 m/s SV, Vlazhnost: 45, Osadki: 0
+Lokacija: Bacioi (selo, Nisporeni
+)
+  Pogoda: oblachno, tMin: 10, tMax: 20, Davlenie: 763, Veter: 14 m/s Z, Vlazhnost: 66, Osadki: 0
+Lokacija: Corjeuti (selo, Singerei
+)
+  Pogoda: oblachno, tMin: 13, tMax: 20, Davlenie: 763, Veter: 3 m/s S, Vlazhnost: 56, Osadki: 0
+Lokacija: Truseni (selo, Cimislia
+)
+  Pogoda: solnechno, tMin: 17, tMax: 29, Davlenie: 758, Veter: 10 m/s V, Vlazhnost: 90, Osadki: 0
+Lokacija: Pelinia (selo, Calarasi
+)
+  Pogoda: pasmurano, tMin: 17, tMax: 29, Davlenie: 765, Veter: 5 m/s SV, Vlazhnost: 78, Osadki: 0
+Lokacija: Slobozia Mare (selo, Calarasi
+)
+  Pogoda: oblachno, tMin: 18, tMax: 27, Davlenie: 762, Veter: 7 m/s V, Vlazhnost: 47, Osadki: 0
+Lokacija: Stauceni (selo, Soroca
+)
+  Pogoda: yasno, tMin: 18, tMax: 30, Davlenie: 756, Veter: 5 m/s YuZ, Vlazhnost: 42, Osadki: 0
+Lokacija: Pererita (selo, Orhei
+)
+  Pogoda: pasmurano, tMin: 18, tMax: 30, Davlenie: 748, Veter: 2 m/s S, Vlazhnost: 87, Osadki: 0
+Lokacija: Milestii Mici (selo, Singerei
+)
+  Pogoda: dozhd, tMin: 13, tMax: 21, Davlenie: 761, Veter: 7 m/s Z, Vlazhnost: 80, Osadki: 12.8
+Lokacija: Saharna (selo, Chishinau
+)
+  Pogoda: pasmurano, tMin: 17, tMax: 29, Davlenie: 750, Veter: 3 m/s Z, Vlazhnost: 41, Osadki: 0
+Lokacija: Tipova (selo, Falesti
+)
+  Pogoda: oblachno, tMin: 13, tMax: 24, Davlenie: 760, Veter: 6 m/s Yu, Vlazhnost: 60, Osadki: 0
+Lokacija: Cricova (selo, Taraclia
+)
+  Pogoda: groza, tMin: 10, tMax: 19, Davlenie: 750, Veter: 2 m/s V, Vlazhnost: 89, Osadki: 1.1
+Lokacija: Condrita (selo, Straseni
+)
+  Pogoda: oblachno, tMin: 14, tMax: 21, Davlenie: 756, Veter: 13 m/s Z, Vlazhnost: 43, Osadki: 0
+Lokacija: Bulboaca (selo, Dubasari
+)
+  Pogoda: groza, tMin: 16, tMax: 24, Davlenie: 761, Veter: 14 m/s V, Vlazhnost: 95, Osadki: 11.1
+Lokacija: Purcari (selo, Glodeni
+)
+  Pogoda: groza, tMin: 14, tMax: 20, Davlenie: 748, Veter: 7 m/s SV, Vlazhnost: 71, Osadki: 13.9
+Lokacija: Naslavcea (selo, Telenesti
+)
+  Pogoda: yasno, tMin: 12, tMax: 22, Davlenie: 750, Veter: 12 m/s V, Vlazhnost: 63, Osadki: 0
+Lokacija: Lozova (selo, Basarabeasca
+)
+  Pogoda: groza, tMin: 15, tMax: 23, Davlenie: 750, Veter: 14 m/s V, Vlazhnost: 43, Osadki: 14.6
+Lokacija: Valeni (selo, Cimislia
+)
+  Pogoda: dozhd, tMin: 16, tMax: 21, Davlenie: 749, Veter: 12 m/s Z, Vlazhnost: 95, Osadki: 12.6
+Lokacija: Giurgiulesti (selo, Straseni
+)
+  Pogoda: dozhd, tMin: 18, tMax: 28, Davlenie: 758, Veter: 10 m/s Z, Vlazhnost: 60, Osadki: 8.4
+Lokacija: Ratus (selo, Cahul
+)
+  Pogoda: yasno, tMin: 13, tMax: 25, Davlenie: 756, Veter: 12 m/s Yu, Vlazhnost: 57, Osadki: 0
+Lokacija: Magdacesti (selo, Calarasi
+)
+  Pogoda: groza, tMin: 17, tMax: 28, Davlenie: 745, Veter: 11 m/s YuZ, Vlazhnost: 52, Osadki: 14.8
+Lokacija: Gratiesti (selo, Straseni
+)
+  Pogoda: oblachno, tMin: 11, tMax: 19, Davlenie: 751, Veter: 3 m/s V, Vlazhnost: 78, Osadki: 0
+Lokacija: Colonita (selo, Singerei
+)
+  Pogoda: groza, tMin: 17, tMax: 26, Davlenie: 751, Veter: 12 m/s Yu, Vlazhnost: 40, Osadki: 8.5
+Lokacija: Tohatin (selo, UTA Gagauzia
+)
+  Pogoda: oblachno, tMin: 10, tMax: 18, Davlenie: 760, Veter: 7 m/s YuV, Vlazhnost: 95, Osadki: 0
+Lokacija: Budesti (selo, Stefan Voda
+)
+  Pogoda: dozhd, tMin: 14, tMax: 20, Davlenie: 760, Veter: 12 m/s S, Vlazhnost: 49, Osadki: 12.8
+Lokacija: Cruzesti (selo, Cahul)
+  Pogoda: pasmurano, tMin: 18, tMax: 27, Davlenie: 759, Veter: 10 m/s YuZ, Vlazhnost: 87, Osadki: 0
+Lokacija: 5665466 (556455654, 6757765)

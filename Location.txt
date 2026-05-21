@@ -1,0 +1,50 @@
+MD-1001      Chishinau          gorod      Causeni
+MD-1002      Balti              gorod      Anenii Noi
+MD-1003      Tiraspol           gorod      Criuleni
+MD-1004      Tighina            gorod      Drochia
+MD-1005      Ribnita            gorod      Orhei
+MD-1006      Cahul              gorod      Anenii Noi
+MD-1007      Ungheni            gorod      UTA Gagauzia
+MD-1008      Soroca             gorod      Cimislia
+MD-1009      Orhei              gorod      Glodeni
+MD-1010      Comrat             gorod      Causeni
+MD-1011      Dubasari           gorod      Riscani
+MD-1012      Straseni           gorod      Telenesti
+MD-1013      Ceadir-Lunga       gorod      Taraclia
+MD-1014      Causeni            gorod      Taraclia
+MD-1015      Edinet             gorod      Singerei
+MD-1016      Drochia            gorod      Cantemir
+MD-1017      Ialoveni           gorod      Ungheni
+MD-1018      Hincesti           gorod      Anenii Noi
+MD-1019      Falesti            gorod      Cahul
+MD-1020      Calarasi           gorod      Ocnita
+MD-1021      Congraz            selo       Drochia
+MD-1022      Costesti           selo       Riscani
+MD-1023      Carpineni          selo       Nisporeni
+MD-1024      Carpineni          selo       Nisporeni
+MD-1025      Baurci             selo       Calarasi
+MD-1026      Bacioi             selo       Nisporeni
+MD-1027      Corjeuti           selo       Singerei
+MD-1028      Truseni            selo       Cimislia
+MD-1029      Pelinia            selo       Calarasi
+MD-1030      Slobozia Mare      selo       Calarasi
+MD-1031      Stauceni           selo       Soroca
+MD-1032      Pererita           selo       Orhei
+MD-1033      Milestii Mici      selo       Singerei
+MD-1034      Saharna            selo       Chishinau
+MD-1035      Tipova             selo       Falesti
+MD-1036      Cricova            selo       Taraclia
+MD-1037      Condrita           selo       Straseni
+MD-1038      Bulboaca           selo       Dubasari
+MD-1039      Purcari            selo       Glodeni
+MD-1040      Naslavcea          selo       Telenesti
+MD-1041      Lozova             selo       Basarabeasca
+MD-1042      Valeni             selo       Cimislia
+MD-1043      Giurgiulesti       selo       Straseni
+MD-1044      Ratus              selo       Cahul
+MD-1045      Magdacesti         selo       Calarasi
+MD-1046      Gratiesti          selo       Straseni
+MD-1047      Colonita           selo       Singerei
+MD-1048      Tohatin            selo       UTA Gagauzia
+MD-1049      Budesti            selo       Stefan Voda
+MD-1050      Cruzesti           selo       Cahul
